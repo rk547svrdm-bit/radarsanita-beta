@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T11:20:28.765Z",
-  "checkedLabel": "18 dicembre 2026 alle ore 12:20",
+  "updatedAt": "2026-12-19T10:47:56.218Z",
+  "checkedLabel": "19 dicembre 2026 alle ore 11:47",
   "method": "Verifica automatica di pagine pubbliche e discovery multi-fonte RadarSanita",
-  "sourcesChecked": 70,
+  "sourcesChecked": 71,
   "outcomes": [
     {
       "id": "manpower-hospice-carignano-2026-06",
@@ -42,6 +42,11 @@
     },
     {
       "id": "manpower-discovered-1059132",
+      "status": "discovered-manpower",
+      "error": null
+    },
+    {
+      "id": "manpower-discovered-1056806",
       "status": "discovered-manpower",
       "error": null
     },
@@ -96,11 +101,6 @@
       "error": null
     },
     {
-      "id": "randstad-infermiere-fmnb-costa-masnaga-lc-costa-masnaga-f571b87b-23c5-4df6-9d53-4d444bb3651b",
-      "status": "discovered-randstad",
-      "error": null
-    },
-    {
       "id": "randstad-infermieri-mfnb-per-importante-ospedale-privato-a-cotignola-cotignola-32cebd87-de21-4319-b89a-7b99659eb3dc",
       "status": "discovered-randstad",
       "error": null
@@ -117,6 +117,11 @@
     },
     {
       "id": "randstad-infermieri-mfnb-per-importante-ospedale-privato-di-bologna-bologna-14930326-0f65-48df-a625-5822b850da6c",
+      "status": "discovered-randstad",
+      "error": null
+    },
+    {
+      "id": "randstad-infermiere-fmnb-costa-masnaga-lc-costa-masnaga-f571b87b-23c5-4df6-9d53-4d444bb3651b",
       "status": "discovered-randstad",
       "error": null
     },
@@ -416,19 +421,19 @@
       },
       "source": "Presidio Sanitario San Camillo - Lavora con noi",
       "sourceUrl": "https://www.sancamillotorino.net/lavora-con-noi",
-      "checked": "18 dicembre 2026 alle ore 12:18",
+      "checked": "19 dicembre 2026 alle ore 11:45",
       "sources": [
         {
           "name": "Presidio Sanitario San Camillo - Lavora con noi",
           "kind": "primaria",
           "url": "https://www.sancamillotorino.net/lavora-con-noi",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:45"
         },
         {
           "name": "Modulo ufficiale autocandidatura infermieri",
           "kind": "primaria",
           "url": "https://www.sancamillotorino.net/lavora-con-noi/autocandidature-infermiere",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:45"
         }
       ],
       "media": {
@@ -440,7 +445,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -582,19 +587,19 @@
       },
       "source": "Presidio Sanitario San Camillo - Lavora con noi",
       "sourceUrl": "https://www.sancamillotorino.net/lavora-con-noi",
-      "checked": "18 dicembre 2026 alle ore 12:18",
+      "checked": "19 dicembre 2026 alle ore 11:45",
       "sources": [
         {
           "name": "Presidio Sanitario San Camillo - Lavora con noi",
           "kind": "primaria",
           "url": "https://www.sancamillotorino.net/lavora-con-noi",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:45"
         },
         {
           "name": "Modulo ufficiale autocandidatura OSS",
           "kind": "primaria",
           "url": "https://www.sancamillotorino.net/lavora-con-noi/autocandidature-oss",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:45"
         }
       ],
       "media": {
@@ -606,7 +611,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -730,7 +735,7 @@
       ],
       "application": {
         "channel": "Pulsante Candidati ora sul portale Manpower",
-        "destinationUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-healthcare/sanit/oss-operatore-socio-sanitario/1035557",
+        "destinationUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/oss-operatore-socio-sanitario/1035557",
         "contactEmail": null,
         "documents": [
           "Documenti da verificare nel portale"
@@ -739,20 +744,20 @@
         "message": "Buongiorno, desidero candidarmi alla posizione di OSS - OPERATORE SOCIO SANITARIO. Allego il curriculum e resto disponibile per un colloquio. Cordiali saluti."
       },
       "source": "Manpower Italia - annuncio 1035557",
-      "sourceUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-healthcare/sanit/oss-operatore-socio-sanitario/1035557",
-      "checked": "18 dicembre 2026 alle ore 12:18",
+      "sourceUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/oss-operatore-socio-sanitario/1035557",
+      "checked": "19 dicembre 2026 alle ore 11:45",
       "sources": [
         {
           "name": "Manpower Italia - annuncio 1035557",
           "kind": "primaria",
-          "url": "https://www.manpower.it/it/annuncio-lavoro/biomedical-healthcare/sanit/oss-operatore-socio-sanitario/1035557",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "url": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/oss-operatore-socio-sanitario/1035557",
+          "checked": "19 dicembre 2026 alle ore 11:45"
         },
         {
           "name": "Manpower Italia - catalogo pubblico",
           "kind": "duplicato",
           "url": "https://www.manpower.it/it/all-jobs",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:45"
         }
       ],
       "media": {
@@ -764,7 +769,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -772,7 +777,7 @@
             "label": "Annuncio e candidatura",
             "status": "source-openable",
             "evidence": [
-              "https://www.manpower.it/it/annuncio-lavoro/biomedical-healthcare/sanit/oss-operatore-socio-sanitario/1035557"
+              "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/oss-operatore-socio-sanitario/1035557"
             ],
             "synthesis": "Annuncio letto da Manpower Italia - annuncio 1035557; candidatura sul canale originale."
           },
@@ -888,7 +893,7 @@
       ],
       "application": {
         "channel": "Pulsante Candidati ora sul portale Manpower",
-        "destinationUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-healthcare/sanit/oss/1034104",
+        "destinationUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/oss/1034104",
         "contactEmail": null,
         "documents": [
           "Documenti da verificare nel portale"
@@ -897,20 +902,20 @@
         "message": "Buongiorno, desidero candidarmi alla posizione di OSS. Allego il curriculum e resto disponibile per un colloquio. Cordiali saluti."
       },
       "source": "Manpower Italia - annuncio 1034104",
-      "sourceUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-healthcare/sanit/oss/1034104",
-      "checked": "18 dicembre 2026 alle ore 12:18",
+      "sourceUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/oss/1034104",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Manpower Italia - annuncio 1034104",
           "kind": "primaria",
-          "url": "https://www.manpower.it/it/annuncio-lavoro/biomedical-healthcare/sanit/oss/1034104",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "url": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/oss/1034104",
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Manpower Italia - catalogo pubblico",
           "kind": "duplicato",
           "url": "https://www.manpower.it/it/all-jobs",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -922,7 +927,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -930,7 +935,7 @@
             "label": "Annuncio e candidatura",
             "status": "source-openable",
             "evidence": [
-              "https://www.manpower.it/it/annuncio-lavoro/biomedical-healthcare/sanit/oss/1034104"
+              "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/oss/1034104"
             ],
             "synthesis": "Annuncio letto da Manpower Italia - annuncio 1034104; candidatura sul canale originale."
           },
@@ -977,8 +982,8 @@
       "company": "Azienda cliente non nominata nell'annuncio",
       "location": "Oss, Italia",
       "coordinates": {
-        "lat": 46.0685807,
-        "lng": 11.1225997
+        "lat": 46.0694369,
+        "lng": 11.1224932
       },
       "coordinatePrecision": "city",
       "contract": "Tempo indeterminato",
@@ -1056,19 +1061,19 @@
       },
       "source": "Manpower Italia - annuncio 1065305",
       "sourceUrl": "https://www.manpower.it/it/annuncio-lavoro/engineering/sanit/infermierea-asa-oss/1065305",
-      "checked": "18 dicembre 2026 alle ore 12:18",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Manpower Italia - annuncio 1065305",
           "kind": "primaria",
           "url": "https://www.manpower.it/it/annuncio-lavoro/engineering/sanit/infermierea-asa-oss/1065305",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Manpower Italia - catalogo pubblico",
           "kind": "duplicato",
           "url": "https://www.manpower.it/it/all-jobs",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -1080,7 +1085,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -1208,7 +1213,7 @@
       ],
       "application": {
         "channel": "Pulsante Candidati ora sul portale Manpower",
-        "destinationUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-healthcare/sanit/infermieri/1062537",
+        "destinationUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/infermieri/1062537",
         "contactEmail": null,
         "documents": [
           "Documenti da verificare nel portale"
@@ -1217,20 +1222,20 @@
         "message": "Buongiorno, desidero candidarmi alla posizione di INFERMIERI. Allego il curriculum e resto disponibile per un colloquio. Cordiali saluti."
       },
       "source": "Manpower Italia - annuncio 1062537",
-      "sourceUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-healthcare/sanit/infermieri/1062537",
-      "checked": "18 dicembre 2026 alle ore 12:18",
+      "sourceUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/infermieri/1062537",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Manpower Italia - annuncio 1062537",
           "kind": "primaria",
-          "url": "https://www.manpower.it/it/annuncio-lavoro/biomedical-healthcare/sanit/infermieri/1062537",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "url": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/infermieri/1062537",
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Manpower Italia - catalogo pubblico",
           "kind": "duplicato",
           "url": "https://www.manpower.it/it/all-jobs",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -1242,7 +1247,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -1250,7 +1255,7 @@
             "label": "Annuncio e candidatura",
             "status": "source-openable",
             "evidence": [
-              "https://www.manpower.it/it/annuncio-lavoro/biomedical-healthcare/sanit/infermieri/1062537"
+              "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/infermieri/1062537"
             ],
             "synthesis": "Annuncio letto da Manpower Italia - annuncio 1062537; candidatura sul canale originale."
           },
@@ -1370,7 +1375,7 @@
       ],
       "application": {
         "channel": "Pulsante Candidati ora sul portale Manpower",
-        "destinationUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-healthcare/sanit/infermiere-strumentista-di-sala-operatoria-in-p-iva-40h-o-ass-a-tempo-indeterminato/1059132",
+        "destinationUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/infermiere-strumentista-di-sala-operatoria-in-p-iva-40h-o-ass-a-tempo-indeterminato/1059132",
         "contactEmail": null,
         "documents": [
           "Documenti da verificare nel portale"
@@ -1379,20 +1384,20 @@
         "message": "Buongiorno, desidero candidarmi alla posizione di Infermiere Strumentista di Sala Operatoria in P. IVA (40€/h) o ASS. A TEMPO INDETERMINATO. Allego il curriculum e resto disponibile per un colloquio. Cordiali saluti."
       },
       "source": "Manpower Italia - annuncio 1059132",
-      "sourceUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-healthcare/sanit/infermiere-strumentista-di-sala-operatoria-in-p-iva-40h-o-ass-a-tempo-indeterminato/1059132",
-      "checked": "18 dicembre 2026 alle ore 12:18",
+      "sourceUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/infermiere-strumentista-di-sala-operatoria-in-p-iva-40h-o-ass-a-tempo-indeterminato/1059132",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Manpower Italia - annuncio 1059132",
           "kind": "primaria",
-          "url": "https://www.manpower.it/it/annuncio-lavoro/biomedical-healthcare/sanit/infermiere-strumentista-di-sala-operatoria-in-p-iva-40h-o-ass-a-tempo-indeterminato/1059132",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "url": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/infermiere-strumentista-di-sala-operatoria-in-p-iva-40h-o-ass-a-tempo-indeterminato/1059132",
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Manpower Italia - catalogo pubblico",
           "kind": "duplicato",
           "url": "https://www.manpower.it/it/all-jobs",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -1404,7 +1409,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -1412,9 +1417,171 @@
             "label": "Annuncio e candidatura",
             "status": "source-openable",
             "evidence": [
-              "https://www.manpower.it/it/annuncio-lavoro/biomedical-healthcare/sanit/infermiere-strumentista-di-sala-operatoria-in-p-iva-40h-o-ass-a-tempo-indeterminato/1059132"
+              "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/infermiere-strumentista-di-sala-operatoria-in-p-iva-40h-o-ass-a-tempo-indeterminato/1059132"
             ],
             "synthesis": "Annuncio letto da Manpower Italia - annuncio 1059132; candidatura sul canale originale."
+          },
+          {
+            "id": "structure-employer",
+            "label": "Struttura o datore",
+            "status": "structure-name-available",
+            "evidence": [
+              "Azienda cliente non nominata nell'annuncio",
+              "Emilia-Romagna, Italia"
+            ],
+            "synthesis": "Datore indicato: Azienda cliente non nominata nell'annuncio; sede dichiarata: Emilia-Romagna, Italia."
+          },
+          {
+            "id": "professional-reputation",
+            "label": "Reputazione professionale",
+            "status": "needs-cross-check",
+            "evidence": [],
+            "synthesis": "Non sono state raccolte valutazioni professionali certe in questa passata: non generare punteggio reputazionale."
+          },
+          {
+            "id": "area-environment",
+            "label": "Zona e ambiente",
+            "status": "geolocated",
+            "evidence": [
+              "Emilia-Romagna, Italia"
+            ],
+            "synthesis": "Emilia-Romagna, Italia è la base logistica usata per distanza, raggio e compatibilità con la ricerca."
+          },
+          {
+            "id": "market-rates",
+            "label": "Tariffe e offerte concorrenti",
+            "status": "computed-in-app-from-published-wages",
+            "evidence": [],
+            "synthesis": "Confronto tariffario calcolato in app da retribuzioni pubblicate per ruolo infermiere."
+          }
+        ]
+      }
+    },
+    {
+      "id": "manpower-discovered-1056806",
+      "publicationStatus": "published",
+      "title": "INFERMIERA/E (presso clinica privata di prestigio)",
+      "company": "Azienda cliente non nominata nell'annuncio",
+      "location": "Emilia-Romagna, Italia",
+      "coordinates": {
+        "lat": 44.525696,
+        "lng": 11.039437
+      },
+      "coordinatePrecision": "city",
+      "contract": "Tempo indeterminato",
+      "schedule": "Assunzione Diretta",
+      "shifts": "Tre turni",
+      "nights": null,
+      "deadline": "2026-12-31",
+      "deadlineLabel": "31 dicembre 2026",
+      "salary": "Non pubblicato",
+      "match": 76,
+      "type": "Selezione tramite agenzia",
+      "category": "privato",
+      "summary": "Annuncio Manpower per infermiere/a con sede indicata a Emilia-Romagna. Condizioni disponibili nella fonte originale.",
+      "reasons": [
+        "Ruolo sanitario dichiarato",
+        "Pagina fonte pubblica",
+        "Candidatura sul canale originale"
+      ],
+      "warning": "Retribuzione e nome del datore non sono pubblicati nell'annuncio.",
+      "requirements": [
+        [
+          "Laurea in Infermieristica",
+          "Richiesta dalla fonte"
+        ],
+        [
+          "Iscrizione OPI",
+          "Richiesta dalla fonte"
+        ]
+      ],
+      "contractDetails": [
+        [
+          "Contratto",
+          "Tempo indeterminato"
+        ],
+        [
+          "Orario",
+          "Assunzione Diretta"
+        ],
+        [
+          "Turni",
+          "Tre turni"
+        ],
+        [
+          "Retribuzione",
+          "Non pubblicata"
+        ],
+        [
+          "Scadenza",
+          "31 dicembre 2026"
+        ]
+      ],
+      "shiftDetails": [
+        [
+          "Organizzazione",
+          "Tre turni"
+        ],
+        [
+          "Notti",
+          "Da verificare"
+        ],
+        [
+          "Sede",
+          "Emilia-Romagna, Italia"
+        ],
+        [
+          "Fonte",
+          "Dettaglio annuncio Manpower"
+        ]
+      ],
+      "application": {
+        "channel": "Pulsante Candidati ora sul portale Manpower",
+        "destinationUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/infermierae-presso-clinica-privata-di-prestigio-/1056806",
+        "contactEmail": null,
+        "documents": [
+          "Documenti da verificare nel portale"
+        ],
+        "missing": "Confermare documenti e disponibilita prima dell'invio",
+        "message": "Buongiorno, desidero candidarmi alla posizione di INFERMIERA/E (presso clinica privata di prestigio). Allego il curriculum e resto disponibile per un colloquio. Cordiali saluti."
+      },
+      "source": "Manpower Italia - annuncio 1056806",
+      "sourceUrl": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/infermierae-presso-clinica-privata-di-prestigio-/1056806",
+      "checked": "19 dicembre 2026 alle ore 11:46",
+      "sources": [
+        {
+          "name": "Manpower Italia - annuncio 1056806",
+          "kind": "primaria",
+          "url": "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/infermierae-presso-clinica-privata-di-prestigio-/1056806",
+          "checked": "19 dicembre 2026 alle ore 11:46"
+        },
+        {
+          "name": "Manpower Italia - catalogo pubblico",
+          "kind": "duplicato",
+          "url": "https://www.manpower.it/it/all-jobs",
+          "checked": "19 dicembre 2026 alle ore 11:46"
+        }
+      ],
+      "media": {
+        "type": "none",
+        "url": null,
+        "sourceUrl": null,
+        "alt": "",
+        "reason": "Nessuna foto verificabile della struttura e pubblicata nella scheda."
+      },
+      "webDossier": {
+        "status": "partial",
+        "checked": "19 dicembre 2026 alle ore 11:47",
+        "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
+        "branches": [
+          {
+            "id": "offer-source",
+            "label": "Annuncio e candidatura",
+            "status": "source-openable",
+            "evidence": [
+              "https://www.manpower.it/it/annuncio-lavoro/biomedical-e-healthcare/sanit/infermierae-presso-clinica-privata-di-prestigio-/1056806"
+            ],
+            "synthesis": "Annuncio letto da Manpower Italia - annuncio 1056806; candidatura sul canale originale."
           },
           {
             "id": "structure-employer",
@@ -1543,19 +1710,19 @@
       },
       "source": "Randstad Italia - infermiere_cortemaggiore_b5b48483-2520-44f7-a6bb-f619ffa80479",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere_cortemaggiore_b5b48483-2520-44f7-a6bb-f619ffa80479/",
-      "checked": "18 dicembre 2026 alle ore 12:18",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermiere_cortemaggiore_b5b48483-2520-44f7-a6bb-f619ffa80479",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere_cortemaggiore_b5b48483-2520-44f7-a6bb-f619ffa80479/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -1567,7 +1734,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -1712,19 +1879,19 @@
       },
       "source": "Randstad Italia - infermiere-per-rsa-genova-fmnb_genova_1fa815a5-edac-4417-912a-a9f4e7864801",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-per-rsa-genova-fmnb_genova_1fa815a5-edac-4417-912a-a9f4e7864801/",
-      "checked": "18 dicembre 2026 alle ore 12:18",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-per-rsa-genova-fmnb_genova_1fa815a5-edac-4417-912a-a9f4e7864801",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-per-rsa-genova-fmnb_genova_1fa815a5-edac-4417-912a-a9f4e7864801/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -1736,7 +1903,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -1877,19 +2044,19 @@
       },
       "source": "Randstad Italia - infermiere-laureando-di-ottobre-mfnb-con-alloggio-per-ospedale-a-bologna_bologna_54d90cb8-d251-424f-af4a-4cc0c84255b8",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-laureando-di-ottobre-mfnb-con-alloggio-per-ospedale-a-bologna_bologna_54d90cb8-d251-424f-af4a-4cc0c84255b8/",
-      "checked": "18 dicembre 2026 alle ore 12:18",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-laureando-di-ottobre-mfnb-con-alloggio-per-ospedale-a-bologna_bologna_54d90cb8-d251-424f-af4a-4cc0c84255b8",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-laureando-di-ottobre-mfnb-con-alloggio-per-ospedale-a-bologna_bologna_54d90cb8-d251-424f-af4a-4cc0c84255b8/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -1901,7 +2068,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -2046,19 +2213,19 @@
       },
       "source": "Randstad Italia - infermiere_torino_f8de1863-8f32-4251-b3f2-615511c126f6",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere_torino_f8de1863-8f32-4251-b3f2-615511c126f6/",
-      "checked": "18 dicembre 2026 alle ore 12:18",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermiere_torino_f8de1863-8f32-4251-b3f2-615511c126f6",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere_torino_f8de1863-8f32-4251-b3f2-615511c126f6/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -2070,7 +2237,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -2211,19 +2378,19 @@
       },
       "source": "Randstad Italia - infermiere-per-clinica-privata_roma_2640e73e-184e-4026-ae2c-4bc7a83d366b",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-per-clinica-privata_roma_2640e73e-184e-4026-ae2c-4bc7a83d366b/",
-      "checked": "18 dicembre 2026 alle ore 12:18",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-per-clinica-privata_roma_2640e73e-184e-4026-ae2c-4bc7a83d366b",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-per-clinica-privata_roma_2640e73e-184e-4026-ae2c-4bc7a83d366b/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -2235,7 +2402,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -2376,19 +2543,19 @@
       },
       "source": "Randstad Italia - infermiere-per-rsa-mfnb_sagliano-micca_05559f76-af0d-47e6-8d95-1c315543fb9a",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-per-rsa-mfnb_sagliano-micca_05559f76-af0d-47e6-8d95-1c315543fb9a/",
-      "checked": "18 dicembre 2026 alle ore 12:18",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-per-rsa-mfnb_sagliano-micca_05559f76-af0d-47e6-8d95-1c315543fb9a",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-per-rsa-mfnb_sagliano-micca_05559f76-af0d-47e6-8d95-1c315543fb9a/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -2400,7 +2567,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -2541,19 +2708,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb_bologna_464fd093-a355-4022-a72d-474bab7a531b",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb_bologna_464fd093-a355-4022-a72d-474bab7a531b/",
-      "checked": "18 dicembre 2026 alle ore 12:18",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb_bologna_464fd093-a355-4022-a72d-474bab7a531b",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb_bologna_464fd093-a355-4022-a72d-474bab7a531b/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -2565,7 +2732,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -2706,19 +2873,19 @@
       },
       "source": "Randstad Italia - infermiere_bologna_268af0cb-3c39-46b7-9384-57e096d94ffb",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere_bologna_268af0cb-3c39-46b7-9384-57e096d94ffb/",
-      "checked": "18 dicembre 2026 alle ore 12:18",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermiere_bologna_268af0cb-3c39-46b7-9384-57e096d94ffb",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere_bologna_268af0cb-3c39-46b7-9384-57e096d94ffb/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -2730,7 +2897,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -2871,19 +3038,19 @@
       },
       "source": "Randstad Italia - infermiere-fmnb_imola_2f269362-dd52-405e-8057-63e6af9413de",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-fmnb_imola_2f269362-dd52-405e-8057-63e6af9413de/",
-      "checked": "18 dicembre 2026 alle ore 12:18",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-fmnb_imola_2f269362-dd52-405e-8057-63e6af9413de",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-fmnb_imola_2f269362-dd52-405e-8057-63e6af9413de/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:18"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -2895,7 +3062,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -3036,19 +3203,19 @@
       },
       "source": "Randstad Italia - infermiere-per-ospedale-privato-milano-mfnb_milano_01f960ba-9282-41eb-a170-1717f32f0192",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-per-ospedale-privato-milano-mfnb_milano_01f960ba-9282-41eb-a170-1717f32f0192/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-per-ospedale-privato-milano-mfnb_milano_01f960ba-9282-41eb-a170-1717f32f0192",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-per-ospedale-privato-milano-mfnb_milano_01f960ba-9282-41eb-a170-1717f32f0192/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -3060,7 +3227,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -3104,171 +3271,6 @@
             "status": "computed-in-app-from-published-wages",
             "evidence": [
               "25.000 € - 26.000 € annuale"
-            ],
-            "synthesis": "Confronto tariffario calcolato in app da retribuzioni pubblicate per ruolo infermiere."
-          }
-        ]
-      }
-    },
-    {
-      "id": "randstad-infermiere-fmnb-costa-masnaga-lc-costa-masnaga-f571b87b-23c5-4df6-9d53-4d444bb3651b",
-      "publicationStatus": "published",
-      "title": "infermiere (f/m/nb) - costa masnaga (lc)",
-      "company": "Struttura sanitaria tramite Randstad Healthcare",
-      "location": "Costa Masnaga, Italia",
-      "coordinates": {
-        "lat": 45.7679634,
-        "lng": 9.2763722
-      },
-      "coordinatePrecision": "city",
-      "contract": "Tempo indeterminato",
-      "schedule": "Part-time",
-      "shifts": "Non dichiarati",
-      "nights": null,
-      "deadline": null,
-      "deadlineLabel": "Scadenza non dichiarata",
-      "salary": "24.000 € - 25.000 € annuale",
-      "match": 84,
-      "type": "Selezione tramite agenzia",
-      "category": "privato",
-      "summary": "Annuncio Randstad per infermiere/a con sede indicata a Costa Masnaga. Condizioni e candidatura sono sulla fonte originale.",
-      "reasons": [
-        "Ruolo sanitario dichiarato",
-        "Fonte pubblica Randstad",
-        "Candidatura sul canale originale"
-      ],
-      "warning": "Retribuzione estratta dalla fonte pubblica.",
-      "requirements": [
-        [
-          "Laurea in Infermieristica",
-          "Richiesta dalla fonte"
-        ],
-        [
-          "Iscrizione OPI",
-          "Richiesta dalla fonte"
-        ]
-      ],
-      "contractDetails": [
-        [
-          "Contratto",
-          "Tempo indeterminato"
-        ],
-        [
-          "Orario",
-          "Part-time"
-        ],
-        [
-          "Turni",
-          "Non dichiarati"
-        ],
-        [
-          "Retribuzione",
-          "24.000 € - 25.000 € annuale"
-        ],
-        [
-          "Scadenza",
-          "Non dichiarata"
-        ]
-      ],
-      "shiftDetails": [
-        [
-          "Organizzazione",
-          "Non dichiarati"
-        ],
-        [
-          "Notti",
-          "Da verificare"
-        ],
-        [
-          "Sede",
-          "Costa Masnaga, Italia"
-        ],
-        [
-          "Fonte",
-          "Dettaglio annuncio Randstad"
-        ]
-      ],
-      "application": {
-        "channel": "Candidatura sul portale Randstad",
-        "destinationUrl": "https://www.randstad.it/offerte-lavoro/infermiere-fmnb-costa-masnaga-lc_costa-masnaga_f571b87b-23c5-4df6-9d53-4d444bb3651b/",
-        "contactEmail": null,
-        "documents": [
-          "CV",
-          "Dati profilo richiesti dal portale"
-        ],
-        "missing": "Completare login Randstad e confermare disponibilita",
-        "message": "Buongiorno, desidero candidarmi alla posizione di infermiere (f/m/nb) - costa masnaga (lc). Allego il curriculum e resto disponibile per un colloquio. Cordiali saluti."
-      },
-      "source": "Randstad Italia - infermiere-fmnb-costa-masnaga-lc_costa-masnaga_f571b87b-23c5-4df6-9d53-4d444bb3651b",
-      "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-fmnb-costa-masnaga-lc_costa-masnaga_f571b87b-23c5-4df6-9d53-4d444bb3651b/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
-      "sources": [
-        {
-          "name": "Randstad Italia - infermiere-fmnb-costa-masnaga-lc_costa-masnaga_f571b87b-23c5-4df6-9d53-4d444bb3651b",
-          "kind": "primaria",
-          "url": "https://www.randstad.it/offerte-lavoro/infermiere-fmnb-costa-masnaga-lc_costa-masnaga_f571b87b-23c5-4df6-9d53-4d444bb3651b/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
-        },
-        {
-          "name": "Randstad Italia - ricerca pubblica",
-          "kind": "duplicato",
-          "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
-        }
-      ],
-      "media": {
-        "type": "none",
-        "url": null,
-        "sourceUrl": null,
-        "alt": "",
-        "reason": "La fonte pubblica non espone una foto verificabile della struttura."
-      },
-      "webDossier": {
-        "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
-        "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
-        "branches": [
-          {
-            "id": "offer-source",
-            "label": "Annuncio e candidatura",
-            "status": "source-openable",
-            "evidence": [
-              "https://www.randstad.it/offerte-lavoro/infermiere-fmnb-costa-masnaga-lc_costa-masnaga_f571b87b-23c5-4df6-9d53-4d444bb3651b/"
-            ],
-            "synthesis": "Annuncio letto da Randstad Italia - infermiere-fmnb-costa-masnaga-lc_costa-masnaga_f571b87b-23c5-4df6-9d53-4d444bb3651b; candidatura sul canale originale."
-          },
-          {
-            "id": "structure-employer",
-            "label": "Struttura o datore",
-            "status": "structure-name-available",
-            "evidence": [
-              "Struttura sanitaria tramite Randstad Healthcare",
-              "Costa Masnaga, Italia"
-            ],
-            "synthesis": "Datore indicato: Struttura sanitaria tramite Randstad Healthcare; sede dichiarata: Costa Masnaga, Italia."
-          },
-          {
-            "id": "professional-reputation",
-            "label": "Reputazione professionale",
-            "status": "needs-cross-check",
-            "evidence": [],
-            "synthesis": "Non sono state raccolte valutazioni professionali certe in questa passata: non generare punteggio reputazionale."
-          },
-          {
-            "id": "area-environment",
-            "label": "Zona e ambiente",
-            "status": "geolocated",
-            "evidence": [
-              "Costa Masnaga, Italia"
-            ],
-            "synthesis": "Costa Masnaga, Italia è la base logistica usata per distanza, raggio e compatibilità con la ricerca."
-          },
-          {
-            "id": "market-rates",
-            "label": "Tariffe e offerte concorrenti",
-            "status": "computed-in-app-from-published-wages",
-            "evidence": [
-              "24.000 € - 25.000 € annuale"
             ],
             "synthesis": "Confronto tariffario calcolato in app da retribuzioni pubblicate per ruolo infermiere."
           }
@@ -3366,19 +3368,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_32cebd87-de21-4319-b89a-7b99659eb3dc",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_32cebd87-de21-4319-b89a-7b99659eb3dc/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_32cebd87-de21-4319-b89a-7b99659eb3dc",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_32cebd87-de21-4319-b89a-7b99659eb3dc/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -3390,7 +3392,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -3531,19 +3533,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_f23db68d-a8ce-421a-b883-031d5a117af7",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_f23db68d-a8ce-421a-b883-031d5a117af7/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_f23db68d-a8ce-421a-b883-031d5a117af7",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_f23db68d-a8ce-421a-b883-031d5a117af7/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -3555,7 +3557,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -3696,19 +3698,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_264a7532-db15-47da-bdb2-f4f080df42fd",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_264a7532-db15-47da-bdb2-f4f080df42fd/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_264a7532-db15-47da-bdb2-f4f080df42fd",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_264a7532-db15-47da-bdb2-f4f080df42fd/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -3720,7 +3722,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -3861,19 +3863,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-di-bologna_bologna_14930326-0f65-48df-a625-5822b850da6c",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-di-bologna_bologna_14930326-0f65-48df-a625-5822b850da6c/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-di-bologna_bologna_14930326-0f65-48df-a625-5822b850da6c",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-di-bologna_bologna_14930326-0f65-48df-a625-5822b850da6c/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -3885,7 +3887,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -3929,6 +3931,171 @@
             "status": "computed-in-app-from-published-wages",
             "evidence": [
               "24.000 € - 26.000 € annuale"
+            ],
+            "synthesis": "Confronto tariffario calcolato in app da retribuzioni pubblicate per ruolo infermiere."
+          }
+        ]
+      }
+    },
+    {
+      "id": "randstad-infermiere-fmnb-costa-masnaga-lc-costa-masnaga-f571b87b-23c5-4df6-9d53-4d444bb3651b",
+      "publicationStatus": "published",
+      "title": "infermiere (f/m/nb) - costa masnaga (lc)",
+      "company": "Struttura sanitaria tramite Randstad Healthcare",
+      "location": "Costa Masnaga, Italia",
+      "coordinates": {
+        "lat": 45.7679634,
+        "lng": 9.2763722
+      },
+      "coordinatePrecision": "city",
+      "contract": "Tempo indeterminato",
+      "schedule": "Part-time",
+      "shifts": "Non dichiarati",
+      "nights": null,
+      "deadline": null,
+      "deadlineLabel": "Scadenza non dichiarata",
+      "salary": "24.000 € - 25.000 € annuale",
+      "match": 84,
+      "type": "Selezione tramite agenzia",
+      "category": "privato",
+      "summary": "Annuncio Randstad per infermiere/a con sede indicata a Costa Masnaga. Condizioni e candidatura sono sulla fonte originale.",
+      "reasons": [
+        "Ruolo sanitario dichiarato",
+        "Fonte pubblica Randstad",
+        "Candidatura sul canale originale"
+      ],
+      "warning": "Retribuzione estratta dalla fonte pubblica.",
+      "requirements": [
+        [
+          "Laurea in Infermieristica",
+          "Richiesta dalla fonte"
+        ],
+        [
+          "Iscrizione OPI",
+          "Richiesta dalla fonte"
+        ]
+      ],
+      "contractDetails": [
+        [
+          "Contratto",
+          "Tempo indeterminato"
+        ],
+        [
+          "Orario",
+          "Part-time"
+        ],
+        [
+          "Turni",
+          "Non dichiarati"
+        ],
+        [
+          "Retribuzione",
+          "24.000 € - 25.000 € annuale"
+        ],
+        [
+          "Scadenza",
+          "Non dichiarata"
+        ]
+      ],
+      "shiftDetails": [
+        [
+          "Organizzazione",
+          "Non dichiarati"
+        ],
+        [
+          "Notti",
+          "Da verificare"
+        ],
+        [
+          "Sede",
+          "Costa Masnaga, Italia"
+        ],
+        [
+          "Fonte",
+          "Dettaglio annuncio Randstad"
+        ]
+      ],
+      "application": {
+        "channel": "Candidatura sul portale Randstad",
+        "destinationUrl": "https://www.randstad.it/offerte-lavoro/infermiere-fmnb-costa-masnaga-lc_costa-masnaga_f571b87b-23c5-4df6-9d53-4d444bb3651b/",
+        "contactEmail": null,
+        "documents": [
+          "CV",
+          "Dati profilo richiesti dal portale"
+        ],
+        "missing": "Completare login Randstad e confermare disponibilita",
+        "message": "Buongiorno, desidero candidarmi alla posizione di infermiere (f/m/nb) - costa masnaga (lc). Allego il curriculum e resto disponibile per un colloquio. Cordiali saluti."
+      },
+      "source": "Randstad Italia - infermiere-fmnb-costa-masnaga-lc_costa-masnaga_f571b87b-23c5-4df6-9d53-4d444bb3651b",
+      "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-fmnb-costa-masnaga-lc_costa-masnaga_f571b87b-23c5-4df6-9d53-4d444bb3651b/",
+      "checked": "19 dicembre 2026 alle ore 11:46",
+      "sources": [
+        {
+          "name": "Randstad Italia - infermiere-fmnb-costa-masnaga-lc_costa-masnaga_f571b87b-23c5-4df6-9d53-4d444bb3651b",
+          "kind": "primaria",
+          "url": "https://www.randstad.it/offerte-lavoro/infermiere-fmnb-costa-masnaga-lc_costa-masnaga_f571b87b-23c5-4df6-9d53-4d444bb3651b/",
+          "checked": "19 dicembre 2026 alle ore 11:46"
+        },
+        {
+          "name": "Randstad Italia - ricerca pubblica",
+          "kind": "duplicato",
+          "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
+          "checked": "19 dicembre 2026 alle ore 11:46"
+        }
+      ],
+      "media": {
+        "type": "none",
+        "url": null,
+        "sourceUrl": null,
+        "alt": "",
+        "reason": "La fonte pubblica non espone una foto verificabile della struttura."
+      },
+      "webDossier": {
+        "status": "partial",
+        "checked": "19 dicembre 2026 alle ore 11:47",
+        "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
+        "branches": [
+          {
+            "id": "offer-source",
+            "label": "Annuncio e candidatura",
+            "status": "source-openable",
+            "evidence": [
+              "https://www.randstad.it/offerte-lavoro/infermiere-fmnb-costa-masnaga-lc_costa-masnaga_f571b87b-23c5-4df6-9d53-4d444bb3651b/"
+            ],
+            "synthesis": "Annuncio letto da Randstad Italia - infermiere-fmnb-costa-masnaga-lc_costa-masnaga_f571b87b-23c5-4df6-9d53-4d444bb3651b; candidatura sul canale originale."
+          },
+          {
+            "id": "structure-employer",
+            "label": "Struttura o datore",
+            "status": "structure-name-available",
+            "evidence": [
+              "Struttura sanitaria tramite Randstad Healthcare",
+              "Costa Masnaga, Italia"
+            ],
+            "synthesis": "Datore indicato: Struttura sanitaria tramite Randstad Healthcare; sede dichiarata: Costa Masnaga, Italia."
+          },
+          {
+            "id": "professional-reputation",
+            "label": "Reputazione professionale",
+            "status": "needs-cross-check",
+            "evidence": [],
+            "synthesis": "Non sono state raccolte valutazioni professionali certe in questa passata: non generare punteggio reputazionale."
+          },
+          {
+            "id": "area-environment",
+            "label": "Zona e ambiente",
+            "status": "geolocated",
+            "evidence": [
+              "Costa Masnaga, Italia"
+            ],
+            "synthesis": "Costa Masnaga, Italia è la base logistica usata per distanza, raggio e compatibilità con la ricerca."
+          },
+          {
+            "id": "market-rates",
+            "label": "Tariffe e offerte concorrenti",
+            "status": "computed-in-app-from-published-wages",
+            "evidence": [
+              "24.000 € - 25.000 € annuale"
             ],
             "synthesis": "Confronto tariffario calcolato in app da retribuzioni pubblicate per ruolo infermiere."
           }
@@ -4030,19 +4197,19 @@
       },
       "source": "Randstad Italia - infermiere-per-centro-di-riabilitazione-mfnb_torino_bca81a25-9a20-4273-b24d-891a221ef5b9",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-per-centro-di-riabilitazione-mfnb_torino_bca81a25-9a20-4273-b24d-891a221ef5b9/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-per-centro-di-riabilitazione-mfnb_torino_bca81a25-9a20-4273-b24d-891a221ef5b9",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-per-centro-di-riabilitazione-mfnb_torino_bca81a25-9a20-4273-b24d-891a221ef5b9/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -4054,7 +4221,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -4191,19 +4358,19 @@
       },
       "source": "Randstad Italia - infermiere-per-centro-residenziale-riabilitativo-genova-mfnb_genova_d10f1729-09b0-4455-bf04-c2787649085b",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-per-centro-residenziale-riabilitativo-genova-mfnb_genova_d10f1729-09b0-4455-bf04-c2787649085b/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-per-centro-residenziale-riabilitativo-genova-mfnb_genova_d10f1729-09b0-4455-bf04-c2787649085b",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-per-centro-residenziale-riabilitativo-genova-mfnb_genova_d10f1729-09b0-4455-bf04-c2787649085b/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -4215,7 +4382,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -4356,19 +4523,19 @@
       },
       "source": "Randstad Italia - infermiere-rsa-fmnb-rovigo-ro_frassinelle-polesine_f1229d54-2291-4794-8f82-0af8b3340b9c",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-rsa-fmnb-rovigo-ro_frassinelle-polesine_f1229d54-2291-4794-8f82-0af8b3340b9c/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-rsa-fmnb-rovigo-ro_frassinelle-polesine_f1229d54-2291-4794-8f82-0af8b3340b9c",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-rsa-fmnb-rovigo-ro_frassinelle-polesine_f1229d54-2291-4794-8f82-0af8b3340b9c/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -4380,7 +4547,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -4521,19 +4688,19 @@
       },
       "source": "Randstad Italia - infermierea-per-rsa-nuxissardegna_nuxis_a987f986-b596-4bb9-bbb5-01336bc6c111",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermierea-per-rsa-nuxissardegna_nuxis_a987f986-b596-4bb9-bbb5-01336bc6c111/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermierea-per-rsa-nuxissardegna_nuxis_a987f986-b596-4bb9-bbb5-01336bc6c111",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermierea-per-rsa-nuxissardegna_nuxis_a987f986-b596-4bb9-bbb5-01336bc6c111/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -4545,7 +4712,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -4686,19 +4853,19 @@
       },
       "source": "Randstad Italia - infermiere-per-rsa-castellamonte_castellamonte_e310d2b4-d4be-4934-bbb8-ef05fdfabaa3",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-per-rsa-castellamonte_castellamonte_e310d2b4-d4be-4934-bbb8-ef05fdfabaa3/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-per-rsa-castellamonte_castellamonte_e310d2b4-d4be-4934-bbb8-ef05fdfabaa3",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-per-rsa-castellamonte_castellamonte_e310d2b4-d4be-4934-bbb8-ef05fdfabaa3/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -4710,7 +4877,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -4851,19 +5018,19 @@
       },
       "source": "Randstad Italia - infermiere-fmnb-figline-valdarno_firenze_9c129dbe-e92a-4a58-976f-ef0ce83d747c",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-fmnb-figline-valdarno_firenze_9c129dbe-e92a-4a58-976f-ef0ce83d747c/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:46",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-fmnb-figline-valdarno_firenze_9c129dbe-e92a-4a58-976f-ef0ce83d747c",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-fmnb-figline-valdarno_firenze_9c129dbe-e92a-4a58-976f-ef0ce83d747c/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:46"
         }
       ],
       "media": {
@@ -4875,7 +5042,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -5016,19 +5183,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_56c2fa92-a402-4d82-8909-4b6973c885d0",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_56c2fa92-a402-4d82-8909-4b6973c885d0/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_56c2fa92-a402-4d82-8909-4b6973c885d0",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_56c2fa92-a402-4d82-8909-4b6973c885d0/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -5040,7 +5207,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -5181,19 +5348,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-di-faenza_faenza_caf85a19-4d3b-427e-a2bb-2776cdd0d095",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-di-faenza_faenza_caf85a19-4d3b-427e-a2bb-2776cdd0d095/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-di-faenza_faenza_caf85a19-4d3b-427e-a2bb-2776cdd0d095",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-di-faenza_faenza_caf85a19-4d3b-427e-a2bb-2776cdd0d095/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -5205,7 +5372,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -5346,19 +5513,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-di-bologna_bologna_759ea26c-0f8d-45cd-8cd1-a6fa39092876",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-di-bologna_bologna_759ea26c-0f8d-45cd-8cd1-a6fa39092876/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-di-bologna_bologna_759ea26c-0f8d-45cd-8cd1-a6fa39092876",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-di-bologna_bologna_759ea26c-0f8d-45cd-8cd1-a6fa39092876/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -5370,7 +5537,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -5511,19 +5678,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_21ac0494-8ad8-47cd-a1d3-a80fcbb903ac",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_21ac0494-8ad8-47cd-a1d3-a80fcbb903ac/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_21ac0494-8ad8-47cd-a1d3-a80fcbb903ac",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_21ac0494-8ad8-47cd-a1d3-a80fcbb903ac/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -5535,7 +5702,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -5592,8 +5759,8 @@
       "company": "Struttura sanitaria tramite Randstad Healthcare",
       "location": "Reggio Nell Emilia, Italia",
       "coordinates": {
-        "lat": 44.7045119,
-        "lng": 10.6571668
+        "lat": 44.7112929,
+        "lng": 10.6411043
       },
       "coordinatePrecision": "city",
       "contract": "Tempo determinato",
@@ -5676,19 +5843,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-reggio-emilia_reggio-nell-emilia_dd894d81-e0db-414c-8276-760d241e5549",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-reggio-emilia_reggio-nell-emilia_dd894d81-e0db-414c-8276-760d241e5549/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-reggio-emilia_reggio-nell-emilia_dd894d81-e0db-414c-8276-760d241e5549",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-reggio-emilia_reggio-nell-emilia_dd894d81-e0db-414c-8276-760d241e5549/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -5700,7 +5867,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -5757,8 +5924,8 @@
       "company": "Struttura sanitaria tramite Randstad Healthcare",
       "location": "Reggio Nell Emilia, Italia",
       "coordinates": {
-        "lat": 44.7045119,
-        "lng": 10.6571668
+        "lat": 44.7112929,
+        "lng": 10.6411043
       },
       "coordinatePrecision": "city",
       "contract": "Tempo determinato",
@@ -5841,19 +6008,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-reggio-emilia_reggio-nell-emilia_4a987efa-4ff5-4688-9733-4afbbb3b5946",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-reggio-emilia_reggio-nell-emilia_4a987efa-4ff5-4688-9733-4afbbb3b5946/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-reggio-emilia_reggio-nell-emilia_4a987efa-4ff5-4688-9733-4afbbb3b5946",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-reggio-emilia_reggio-nell-emilia_4a987efa-4ff5-4688-9733-4afbbb3b5946/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -5865,7 +6032,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -5922,8 +6089,8 @@
       "company": "Struttura sanitaria tramite Randstad Healthcare",
       "location": "Reggio Nell Emilia, Italia",
       "coordinates": {
-        "lat": 44.7045119,
-        "lng": 10.6571668
+        "lat": 44.7112929,
+        "lng": 10.6411043
       },
       "coordinatePrecision": "city",
       "contract": "Tempo determinato",
@@ -6006,19 +6173,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-reggio-emilia_reggio-nell-emilia_85c63a1d-4e2c-4ee8-a50f-ca6febb16205",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-reggio-emilia_reggio-nell-emilia_85c63a1d-4e2c-4ee8-a50f-ca6febb16205/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-reggio-emilia_reggio-nell-emilia_85c63a1d-4e2c-4ee8-a50f-ca6febb16205",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-reggio-emilia_reggio-nell-emilia_85c63a1d-4e2c-4ee8-a50f-ca6febb16205/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -6030,7 +6197,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -6171,19 +6338,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_90e81f20-cd7e-4d58-9a18-13ce500ddde1",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_90e81f20-cd7e-4d58-9a18-13ce500ddde1/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_90e81f20-cd7e-4d58-9a18-13ce500ddde1",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_90e81f20-cd7e-4d58-9a18-13ce500ddde1/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -6195,7 +6362,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -6336,19 +6503,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_1ab743e0-491e-490f-abe5-05e3acbb780c",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_1ab743e0-491e-490f-abe5-05e3acbb780c/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_1ab743e0-491e-490f-abe5-05e3acbb780c",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_1ab743e0-491e-490f-abe5-05e3acbb780c/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -6360,7 +6527,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -6501,19 +6668,19 @@
       },
       "source": "Randstad Italia - infermiere-per-casa-di-cura-mfb_cremona_24026984-18bc-46e0-8e50-a65278b0c88f",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-per-casa-di-cura-mfb_cremona_24026984-18bc-46e0-8e50-a65278b0c88f/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-per-casa-di-cura-mfb_cremona_24026984-18bc-46e0-8e50-a65278b0c88f",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-per-casa-di-cura-mfb_cremona_24026984-18bc-46e0-8e50-a65278b0c88f/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -6525,7 +6692,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -6666,19 +6833,19 @@
       },
       "source": "Randstad Italia - infermiere-per-casa-di-cura-neuropsichiatrica-provincia-di-cuneo-fmnb_bra_79c00fee-dee7-4cf6-b564-41370c840e87",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-per-casa-di-cura-neuropsichiatrica-provincia-di-cuneo-fmnb_bra_79c00fee-dee7-4cf6-b564-41370c840e87/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-per-casa-di-cura-neuropsichiatrica-provincia-di-cuneo-fmnb_bra_79c00fee-dee7-4cf6-b564-41370c840e87",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-per-casa-di-cura-neuropsichiatrica-provincia-di-cuneo-fmnb_bra_79c00fee-dee7-4cf6-b564-41370c840e87/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -6690,7 +6857,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -6831,19 +6998,19 @@
       },
       "source": "Randstad Italia - infermiere-per-rsa-castellamonte_castellamonte_3a27677c-9d33-4c1f-b0be-8e148c7d3225",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-per-rsa-castellamonte_castellamonte_3a27677c-9d33-4c1f-b0be-8e148c7d3225/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-per-rsa-castellamonte_castellamonte_3a27677c-9d33-4c1f-b0be-8e148c7d3225",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-per-rsa-castellamonte_castellamonte_3a27677c-9d33-4c1f-b0be-8e148c7d3225/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -6855,7 +7022,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -6996,19 +7163,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_5a708781-a206-4e15-844b-ece2cf1aef17",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_5a708781-a206-4e15-844b-ece2cf1aef17/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_5a708781-a206-4e15-844b-ece2cf1aef17",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_5a708781-a206-4e15-844b-ece2cf1aef17/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -7020,7 +7187,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -7161,19 +7328,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_371751eb-0910-4977-851b-e5a117954f02",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_371751eb-0910-4977-851b-e5a117954f02/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_371751eb-0910-4977-851b-e5a117954f02",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-bologna_bologna_371751eb-0910-4977-851b-e5a117954f02/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -7185,7 +7352,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -7326,19 +7493,19 @@
       },
       "source": "Randstad Italia - infermiere-fmnb-viareggio_viareggio_f36a3e9a-b6c7-49d0-ae2e-a1fd098ba34f",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-fmnb-viareggio_viareggio_f36a3e9a-b6c7-49d0-ae2e-a1fd098ba34f/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-fmnb-viareggio_viareggio_f36a3e9a-b6c7-49d0-ae2e-a1fd098ba34f",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-fmnb-viareggio_viareggio_f36a3e9a-b6c7-49d0-ae2e-a1fd098ba34f/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -7350,7 +7517,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -7491,19 +7658,19 @@
       },
       "source": "Randstad Italia - infermiere-per-rsa-vercelli-fmnb_vercelli_b02da770-7de7-4bb7-9617-87046a3eab96",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-per-rsa-vercelli-fmnb_vercelli_b02da770-7de7-4bb7-9617-87046a3eab96/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-per-rsa-vercelli-fmnb_vercelli_b02da770-7de7-4bb7-9617-87046a3eab96",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-per-rsa-vercelli-fmnb_vercelli_b02da770-7de7-4bb7-9617-87046a3eab96/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -7515,7 +7682,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -7572,8 +7739,8 @@
       "company": "Struttura sanitaria tramite Randstad Healthcare",
       "location": "Reggio Nell Emilia, Italia",
       "coordinates": {
-        "lat": 44.7045119,
-        "lng": 10.6571668
+        "lat": 44.7112929,
+        "lng": 10.6411043
       },
       "coordinatePrecision": "city",
       "contract": "Tempo determinato",
@@ -7656,19 +7823,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-reggio-emilia_reggio-nell-emilia_136c9c62-3a66-4f45-8d3a-d67a03dfb6b2",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-reggio-emilia_reggio-nell-emilia_136c9c62-3a66-4f45-8d3a-d67a03dfb6b2/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-reggio-emilia_reggio-nell-emilia_136c9c62-3a66-4f45-8d3a-d67a03dfb6b2",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-reggio-emilia_reggio-nell-emilia_136c9c62-3a66-4f45-8d3a-d67a03dfb6b2/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -7680,7 +7847,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -7821,19 +7988,19 @@
       },
       "source": "Randstad Italia - infermiera-per-ente-pubblicofmnb_legnago_9986af0d-b36d-40db-8f5f-c27c72ee1bee",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiera-per-ente-pubblicofmnb_legnago_9986af0d-b36d-40db-8f5f-c27c72ee1bee/",
-      "checked": "18 dicembre 2026 alle ore 12:19",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermiera-per-ente-pubblicofmnb_legnago_9986af0d-b36d-40db-8f5f-c27c72ee1bee",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiera-per-ente-pubblicofmnb_legnago_9986af0d-b36d-40db-8f5f-c27c72ee1bee/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:19"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -7845,7 +8012,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -7986,19 +8153,19 @@
       },
       "source": "Randstad Italia - infermiere-rsa-fmnb_varese_ebc513d4-32ba-430e-9f70-35bf8e4c9453",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-rsa-fmnb_varese_ebc513d4-32ba-430e-9f70-35bf8e4c9453/",
-      "checked": "18 dicembre 2026 alle ore 12:20",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-rsa-fmnb_varese_ebc513d4-32ba-430e-9f70-35bf8e4c9453",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-rsa-fmnb_varese_ebc513d4-32ba-430e-9f70-35bf8e4c9453/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -8010,7 +8177,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -8151,19 +8318,19 @@
       },
       "source": "Randstad Italia - infermiere-per-ospedale-mfnb_milano_f53c09e5-2fb8-4245-9b12-93c0feafdcab",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-per-ospedale-mfnb_milano_f53c09e5-2fb8-4245-9b12-93c0feafdcab/",
-      "checked": "18 dicembre 2026 alle ore 12:20",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-per-ospedale-mfnb_milano_f53c09e5-2fb8-4245-9b12-93c0feafdcab",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-per-ospedale-mfnb_milano_f53c09e5-2fb8-4245-9b12-93c0feafdcab/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -8175,7 +8342,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -8316,19 +8483,19 @@
       },
       "source": "Randstad Italia - infermiere-carcere-roma-fmnb_roma_e3080b81-a001-4637-8f68-6ed7d408fa38",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-carcere-roma-fmnb_roma_e3080b81-a001-4637-8f68-6ed7d408fa38/",
-      "checked": "18 dicembre 2026 alle ore 12:20",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-carcere-roma-fmnb_roma_e3080b81-a001-4637-8f68-6ed7d408fa38",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-carcere-roma-fmnb_roma_e3080b81-a001-4637-8f68-6ed7d408fa38/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -8340,7 +8507,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -8481,19 +8648,19 @@
       },
       "source": "Randstad Italia - infermiere-per-centro-la-melagrana_impruneta_98a10416-422c-4214-b21a-24fc6097a24e",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-per-centro-la-melagrana_impruneta_98a10416-422c-4214-b21a-24fc6097a24e/",
-      "checked": "18 dicembre 2026 alle ore 12:20",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-per-centro-la-melagrana_impruneta_98a10416-422c-4214-b21a-24fc6097a24e",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-per-centro-la-melagrana_impruneta_98a10416-422c-4214-b21a-24fc6097a24e/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -8505,7 +8672,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -8650,19 +8817,19 @@
       },
       "source": "Randstad Italia - infermiere-per-hospice-mfnb_torino_861c3eb5-f489-4fdd-ae30-43d4728bb7ff",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-per-hospice-mfnb_torino_861c3eb5-f489-4fdd-ae30-43d4728bb7ff/",
-      "checked": "18 dicembre 2026 alle ore 12:20",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-per-hospice-mfnb_torino_861c3eb5-f489-4fdd-ae30-43d4728bb7ff",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-per-hospice-mfnb_torino_861c3eb5-f489-4fdd-ae30-43d4728bb7ff/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -8674,7 +8841,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -8815,19 +8982,19 @@
       },
       "source": "Randstad Italia - infermiere-per-centro-la-melagrana_prato_552a86e5-7d1f-40d5-9748-f37e806421ee",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-per-centro-la-melagrana_prato_552a86e5-7d1f-40d5-9748-f37e806421ee/",
-      "checked": "18 dicembre 2026 alle ore 12:20",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-per-centro-la-melagrana_prato_552a86e5-7d1f-40d5-9748-f37e806421ee",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-per-centro-la-melagrana_prato_552a86e5-7d1f-40d5-9748-f37e806421ee/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -8839,7 +9006,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -8980,19 +9147,19 @@
       },
       "source": "Randstad Italia - infermiere-fmnb-terranuova-bracciolini_terranuova-bracciolini_cb6d3d70-8a3f-4a67-9c44-6a28f0a06020",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-fmnb-terranuova-bracciolini_terranuova-bracciolini_cb6d3d70-8a3f-4a67-9c44-6a28f0a06020/",
-      "checked": "18 dicembre 2026 alle ore 12:20",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-fmnb-terranuova-bracciolini_terranuova-bracciolini_cb6d3d70-8a3f-4a67-9c44-6a28f0a06020",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-fmnb-terranuova-bracciolini_terranuova-bracciolini_cb6d3d70-8a3f-4a67-9c44-6a28f0a06020/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -9004,7 +9171,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -9145,19 +9312,19 @@
       },
       "source": "Randstad Italia - infermierea-mfnb-per-importante-ospedale-privato-a-bologna_bologna_64b2fe55-fb39-4af4-ac21-f1dd97d2d6f8",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermierea-mfnb-per-importante-ospedale-privato-a-bologna_bologna_64b2fe55-fb39-4af4-ac21-f1dd97d2d6f8/",
-      "checked": "18 dicembre 2026 alle ore 12:20",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermierea-mfnb-per-importante-ospedale-privato-a-bologna_bologna_64b2fe55-fb39-4af4-ac21-f1dd97d2d6f8",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermierea-mfnb-per-importante-ospedale-privato-a-bologna_bologna_64b2fe55-fb39-4af4-ac21-f1dd97d2d6f8/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -9169,7 +9336,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -9310,19 +9477,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-di-bologna_bologna_199d94ee-4b6d-41cb-8248-adc2549f6c8b",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-di-bologna_bologna_199d94ee-4b6d-41cb-8248-adc2549f6c8b/",
-      "checked": "18 dicembre 2026 alle ore 12:20",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-di-bologna_bologna_199d94ee-4b6d-41cb-8248-adc2549f6c8b",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-di-bologna_bologna_199d94ee-4b6d-41cb-8248-adc2549f6c8b/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -9334,7 +9501,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -9475,19 +9642,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-faenza_faenza_47f4532d-8836-431b-a98b-8e7e93d136f4",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-faenza_faenza_47f4532d-8836-431b-a98b-8e7e93d136f4/",
-      "checked": "18 dicembre 2026 alle ore 12:20",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-faenza_faenza_47f4532d-8836-431b-a98b-8e7e93d136f4",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-faenza_faenza_47f4532d-8836-431b-a98b-8e7e93d136f4/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-3/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -9499,7 +9666,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -9640,19 +9807,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_dafbc1c0-d612-4583-a3c3-cf33d6324c59",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_dafbc1c0-d612-4583-a3c3-cf33d6324c59/",
-      "checked": "18 dicembre 2026 alle ore 12:20",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_dafbc1c0-d612-4583-a3c3-cf33d6324c59",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-cotignola_cotignola_dafbc1c0-d612-4583-a3c3-cf33d6324c59/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-3/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -9664,7 +9831,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -9805,19 +9972,19 @@
       },
       "source": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-faenza_faenza_9c017ca6-471e-4463-87cb-11b023d2458f",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-faenza_faenza_9c017ca6-471e-4463-87cb-11b023d2458f/",
-      "checked": "18 dicembre 2026 alle ore 12:20",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermieri-mfnb-per-importante-ospedale-privato-a-faenza_faenza_9c017ca6-471e-4463-87cb-11b023d2458f",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermieri-mfnb-per-importante-ospedale-privato-a-faenza_faenza_9c017ca6-471e-4463-87cb-11b023d2458f/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -9829,7 +9996,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -9970,19 +10137,19 @@
       },
       "source": "Randstad Italia - infermiere-rsa_ravenna_a2ffd6fd-8bdb-40fd-9ce5-b878d9b5a1a4",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-rsa_ravenna_a2ffd6fd-8bdb-40fd-9ce5-b878d9b5a1a4/",
-      "checked": "18 dicembre 2026 alle ore 12:20",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-rsa_ravenna_a2ffd6fd-8bdb-40fd-9ce5-b878d9b5a1a4",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-rsa_ravenna_a2ffd6fd-8bdb-40fd-9ce5-b878d9b5a1a4/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-3/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -9994,7 +10161,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -10135,19 +10302,19 @@
       },
       "source": "Randstad Italia - infermiere-per-centro-trattamento-dca_soriano-nel-cimino_6c5d9488-8889-4857-ab37-6332ddd56cf5",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-per-centro-trattamento-dca_soriano-nel-cimino_6c5d9488-8889-4857-ab37-6332ddd56cf5/",
-      "checked": "18 dicembre 2026 alle ore 12:20",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-per-centro-trattamento-dca_soriano-nel-cimino_6c5d9488-8889-4857-ab37-6332ddd56cf5",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-per-centro-trattamento-dca_soriano-nel-cimino_6c5d9488-8889-4857-ab37-6332ddd56cf5/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -10159,7 +10326,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -10300,19 +10467,19 @@
       },
       "source": "Randstad Italia - infermiere-fmnb_bergamo_bef9e7d0-48e2-423e-ba6a-053d0e021643",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-fmnb_bergamo_bef9e7d0-48e2-423e-ba6a-053d0e021643/",
-      "checked": "18 dicembre 2026 alle ore 12:20",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-fmnb_bergamo_bef9e7d0-48e2-423e-ba6a-053d0e021643",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-fmnb_bergamo_bef9e7d0-48e2-423e-ba6a-053d0e021643/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-3/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -10324,7 +10491,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
@@ -10465,19 +10632,19 @@
       },
       "source": "Randstad Italia - infermiere-per-rp-santo-spirito_pietra-ligure_dadaeb1e-541e-47d4-a656-9c3ba2061be6",
       "sourceUrl": "https://www.randstad.it/offerte-lavoro/infermiere-per-rp-santo-spirito_pietra-ligure_dadaeb1e-541e-47d4-a656-9c3ba2061be6/",
-      "checked": "18 dicembre 2026 alle ore 12:20",
+      "checked": "19 dicembre 2026 alle ore 11:47",
       "sources": [
         {
           "name": "Randstad Italia - infermiere-per-rp-santo-spirito_pietra-ligure_dadaeb1e-541e-47d4-a656-9c3ba2061be6",
           "kind": "primaria",
           "url": "https://www.randstad.it/offerte-lavoro/infermiere-per-rp-santo-spirito_pietra-ligure_dadaeb1e-541e-47d4-a656-9c3ba2061be6/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         },
         {
           "name": "Randstad Italia - ricerca pubblica",
           "kind": "duplicato",
           "url": "https://www.randstad.it/offerte-lavoro/q-infermiere/page-2/",
-          "checked": "18 dicembre 2026 alle ore 12:20"
+          "checked": "19 dicembre 2026 alle ore 11:47"
         }
       ],
       "media": {
@@ -10489,7 +10656,7 @@
       },
       "webDossier": {
         "status": "partial",
-        "checked": "18 dicembre 2026 alle ore 12:20",
+        "checked": "19 dicembre 2026 alle ore 11:47",
         "principle": "Dossier generato per sintetizzare controlli interni oltre il singolo annuncio, senza rimandare l'utente a motori di ricerca.",
         "branches": [
           {
